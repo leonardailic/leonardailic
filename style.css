@@ -1,0 +1,68 @@
+@charset "UTF-8";
+/* CSS Document */
+@font-face{
+	font-family: "LeonardaIlicc";
+	src: url url("LeonardaIlicc.ttf");
+}
+
+body{
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background-image: url("slike/pozadina.jpg");
+	background-size: cover;
+	background-attachment: fixed;
+	color: #ffffff;
+}
+
+header{
+	background-color: rgba(0, 0, 0, 0.7);
+	padding: 20px;
+	text-align: center
+}
+
+h1{
+	font-family: "LeonardaIlicc";
+	font-size: 48px;
+}
+
+h2{
+	font-size: 24px;
+}
+
+nav ul{
+	list-style: none;
+	padding: 0px;
+	margin: 20px 0 0 0;
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+}
+
+nav a{
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+nav a:hover{
+	color: #00ffff;
+}
+
+main{
+	background-color: rgba(0, 0, 0, 0.7);
+	max-width: 900px;
+	margin: 40px auto;
+	padding: 30px;
+	border-radius: 10px;
+}
+
+img{
+	max-width: 100%;
+	margin: 10px 0;
+	border-radius: 8px;
+}
+
+video{
+	width: 100%;
+	margin-top: 20px;
+}
