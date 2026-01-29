@@ -1,8 +1,15 @@
 @charset "UTF-8";
 /* CSS Document */
-@font-face{
-	font-family: "LeonardaIlicc";
-	src: url url("LeonardaIlicc.ttf");
+@font-face {
+    font-family: "LeonardaIlicc";
+    src: url("LeonardaIlicc.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "LeonardaIlicc", sans-serif; 
+    font-size: 48px;
 }
 
 body{
@@ -18,11 +25,6 @@ header{
 	background-color: rgba(0, 0, 0, 0.7);
 	padding: 20px;
 	text-align: center
-}
-
-h1{
-	font-family: "LeonardaIlicc";
-	font-size: 48px;
 }
 
 h2{
